@@ -153,6 +153,8 @@ These programs demonstrate:
 
 ---
 
-**Author:** Created for Python programming education
+**Author:** Ebenezer Ekunke
+
 **License:** MIT
+
 **Purpose:** Educational demonstration of core programming concepts
